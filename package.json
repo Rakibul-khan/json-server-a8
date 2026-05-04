@@ -1,0 +1,18 @@
+{
+  "name": "a8-json-server",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "server": "json-server --watch db.json --port 5000"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "json": "^11.0.0",
+    "json-server": "^1.0.0-beta.15",
+    "server": "^1.0.42"
+  }
+}
